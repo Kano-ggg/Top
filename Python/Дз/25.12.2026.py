@@ -221,8 +221,7 @@ def play_dungeon():
     print(f"Игра закончилась за {steps} шагов.")
 
 
-if __name__ == "__main__":
-    play_dungeon()
+a = play_dungeon()
 
 
 
