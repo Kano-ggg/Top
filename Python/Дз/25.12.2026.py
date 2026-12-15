@@ -178,7 +178,6 @@ def play_dungeon():
         choice = input("Выберите действие (1/2/3): ").strip()
 
         if choice == "1":
-            # Открыть сундук: может дать золото, но иногда наносит урон
             chance = random.random()
             if chance < 0.7:
                 gain_gold = random.randint(5, 15)
