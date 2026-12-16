@@ -20,4 +20,3 @@ def pjd(word):
 def pal(word):
     if word[::-1] == word:
         print("Palindrom")
-
